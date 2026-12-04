@@ -1,0 +1,7 @@
+{
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "files.insertFinalNewline": true,
+
+    "terminal.integrated.enablePersistentSessions": false
+}
