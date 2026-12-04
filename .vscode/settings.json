@@ -3,5 +3,12 @@
     "files.eol": "\n",
     "files.insertFinalNewline": true,
 
+    "cSpell.enabledFileTypes": {
+        "*": false,
+        "markdown": true
+    },
+    "cSpell.words": [
+    ],
+
     "terminal.integrated.enablePersistentSessions": false
 }
