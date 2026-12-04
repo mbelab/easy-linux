@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "bierner.markdown-mermaid",
+        "davidanson.vscode-markdownlint",
+        "eamodio.gitlens",
+        "hediet.vscode-drawio",
+        "mhutchie.git-graph",
+        "ms-vscode.hexeditor",
+        "streetsidesoftware.code-spell-checker",
+        "tomoki1207.pdf",
+        "yzhang.markdown-all-in-one"
+    ]
+}
